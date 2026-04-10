@@ -6,22 +6,6 @@ This page documents features that were considered and explored but ultimately de
 provides context for anyone wondering why a particular idea isn't in the app, whether that's for
 technical, policy, or scope reasons.
 
-## App Behavior
-
-### Keep-alive service
-
-The app itself is not used frequently, only when you need to edit a widget. Widgets run
-independently within your app launcher. This can make Android think that the app is not important,
-and the system will stop it to claim back resources. When the app is stopped, its widgets are too.
-
-What's known in Android as a _Foreground Service_ could remediate this issue as it would allow the
-app to run continuously, keeping widgets up-to-date and informing the system that the app is
-important. Unfortunately, Android is becoming increasingly strict with apps that require this type
-of service, requiring developers to go through a special review on Play Console, increasing the risk
-of app rejections.
-
-You can find useful resources in the app settings tab to ensure that the widget works as expected.
-
 ## Photo Formats & Sources
 
 ### Animated GIFs
