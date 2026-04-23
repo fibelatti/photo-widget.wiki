@@ -8,16 +8,6 @@ technical, policy, or scope reasons.
 
 ## Photo Formats & Sources
 
-### Animated GIFs
-
-While commonly requested, the way Android widgets work makes this very challenging to support while
-maintaining good app performance as well as not increasing the battery consumption.
-
-Officially, widgets can only display static images. Animated GIFs are nothing more than a bunch of
-static images (frames) played on a loop. It's possible for the app to mimic this behavior for
-simpler GIFs, but this means that the app needs to constantly run. Given these constraints, adding
-GIF support is not planned.
-
 ### Videos
 
 While commonly requested, this is fundamentally constrained by how Android widgets work. There's a
